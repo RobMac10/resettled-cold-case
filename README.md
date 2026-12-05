@@ -2,7 +2,7 @@
 
 A companion cold case app for the book *Resettled on Ancient Ground*. Case file RS-1898/01.
 
-**Public URL (not live until it is approved):** https://robmac10.github.io/resettled-cold-case/
+**Public URL:** https://robmac10.github.io/resettled-cold-case/
 
 Parts: `index.html` (The Page, The Case, My Finding, Super Sleuths, with an animated map of Mary's road), `present.html` (big-screen view) and `game.html` (sort the claims).
 Timeline companion: https://robmac10.github.io/resettled-timeline/
